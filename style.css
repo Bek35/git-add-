@@ -1,0 +1,15 @@
+ body.light {
+  background: white;
+  color: black;
+}
+body.dark {
+  background: black;
+  color: white;
+}
+
+button {
+  transition: transform 0.3s;
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}

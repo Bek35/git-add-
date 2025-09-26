@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+ <html>
+<head>
+    <meta charset="UTF=8">
+    <title>JavaScript</title>
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+    <script src="scrip.js"></script>
+</head>
+
+<body class="light">
+  <button onclick="toggleTheme()">Сменить тему</button>
+  
+  <nav>
+    <button onclick="showTab('weather')">🌦 Погода</button>
+    <button onclick="showTab('movies')">🎬 Фильмы</button>
+    <button onclick="showTab('cats')">🐱 Коты</button>
+    <button onclick="showTab('jokes')">😂 Шутки</button>
+  </nav>
+
+  <div id="weather" class="tab">
+
+    <input id="cityInput" placeholder="Введите город">
+    <button onclick="getWeather()">Показать погоду</button>
+    <div id="result"></div>
+  </div>
+
+  <div id="movies" class="tab" style="display: none;">
+
+    <input id="movieInput" placeholder="Введите название фильма">
+    <button onclick="getMovie()">Найти фильм</button>
+    <div id="movieResult"></div>
+  </div>
+
+  <div id="cats" class="tab" style="display: none;">
+
+    <button onclick="getFact()">Новый факт</button>
+    <div id="fact"></div>
+  </div>
+
+  <div id="jokes" class="tab" style="display: none;">
+
+    <button onclick="getJoke()">Пошути</button>
+    <div id="joke"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+ </html>
